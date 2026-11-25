@@ -2,11 +2,11 @@
 <html lang="en">
 
 <head>
-  <title>Zhenwei (Zavier) Wang</title>
+  <title>Zhenwei Wang</title>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Zhenwei (Zavier) Wang — Researcher at Tencent HY World. Generative AI for 3D worlds.">
-  <link rel="icon" href="images/dundun_trans2.png">
+  <meta name="description" content="Zhenwei Wang — Research Scientist on the HY World Model Team at Tencent Hunyuan. Generative AI for 3D worlds.">
+  <link rel="icon" type="image/png" href="images/ZhenweiWang.png">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -489,8 +489,7 @@
       color: var(--text-2);
       font-size: 15px;
     }
-    .news-list li.news-hidden { display: none; }
-    .news-list.expanded li.news-hidden { display: grid; }
+    .news-list:not(.expanded) > li:nth-child(n + 7) { display: none; }
 
     .news-toggle {
       margin-top: 18px;
@@ -532,6 +531,16 @@
       background: var(--bg-soft);
       border: 1px solid var(--border-soft);
       transition: transform 0.4s var(--ease), box-shadow 0.4s var(--ease), border-color 0.3s var(--ease);
+    }
+    .media-thumb-label {
+      display: grid;
+      place-items: center;
+      aspect-ratio: 16 / 9;
+      padding: 12px;
+      color: var(--accent);
+      font-size: 18px;
+      font-weight: 600;
+      letter-spacing: 0.02em;
     }
     .media-thumb video,
     .media-thumb img {
@@ -973,7 +982,7 @@
   <!-- ========== Navigation ========== -->
   <nav class="nav" aria-label="Primary">
     <div class="nav-inner">
-      <a href="#top" class="nav-brand">Zhenwei (Zavier) Wang</a>
+      <a href="#top" class="nav-brand">Zhenwei Wang</a>
       <div class="nav-links">
         <a href="#news" class="nav-link">News</a>
         <a href="#works" class="nav-link">Open-Source</a>
@@ -997,10 +1006,10 @@
           <p class="hero-tagline reveal reveal-1">Building generative AI for 3D world models.</p>
           <div class="hero-rule reveal reveal-2"></div>
           <p class="hero-role reveal reveal-3">
-            Researcher at Tencent Hunyuan, working on the <a href="https://3d-models.hunyuan.tencent.com/world/">HY&nbsp;World</a> model series.
+            Research Scientist on the <a href="https://3d-models.hunyuan.tencent.com/world/">HY&nbsp;World Model Team</a> at Tencent Hunyuan.
           </p>
           <p class="hero-bio reveal reveal-3">
-            Ph.D. from <a href="https://www.cityu.edu.hk/">CityU</a>, advised by <a href="https://www.cs.cityu.edu.hk/~rynson/">Prof. Rynson W.H. Lau</a> and <a href="https://rfidblog.org.uk/">Prof. Gerhard Hancke</a>. During my Ph.D., I worked closely with <a href="https://tengfei-wang.github.io/">Tengfei Wang</a> and <a href="https://liuziwei7.github.io/">Ziwei Liu</a> at <a href="https://www.shlab.org.cn/">Shanghai AI Lab</a> &amp; <a href="https://www.mmlab-ntu.com/">MMLab@NTU</a>, and with <a href="http://nxzhao.com/">Nanxuan Zhao</a> at Adobe Research. My research interests span world models, 3D reconstruction, 3D asset generation, and video generation.
+            Ph.D. from <a href="https://www.cityu.edu.hk/">CityU</a>, advised by <a href="https://www.cs.cityu.edu.hk/~rynson/">Prof. Rynson W.H. Lau</a> and <a href="https://rfidblog.org.uk/">Prof. Gerhard Hancke</a>. During my Ph.D., I worked closely with <a href="https://tengfei-wang.github.io/">Tengfei Wang</a> and <a href="https://liuziwei7.github.io/">Ziwei Liu</a> at <a href="https://www.shlab.org.cn/">Shanghai AI Lab</a> &amp; <a href="https://www.mmlab-ntu.com/">MMLab@NTU</a>, and with <a href="http://nxzhao.com/">Nanxuan Zhao</a> at Adobe Research. I work on 3D reconstruction and scene generation, interactive video world models, and coding agents for 3D scene modeling.
           </p>
           <div class="hero-social reveal reveal-4">
             <a href="https://scholar.google.com/citations?hl=en&user=qqaaa70AAAAJ" title="Google Scholar" aria-label="Google Scholar"><i class="ai ai-google-scholar"></i></a>
@@ -1028,16 +1037,17 @@
         <h2 class="section-title reveal">News</h2>
         <div class="section-rule reveal reveal-1"></div>
         <ul class="news-list reveal reveal-2">
+          <li><span class="news-date">2026.09</span><span class="news-text">One paper accepted to NeurIPS 2026.</span></li>
           <li><span class="news-date">2026.06</span><span class="news-text">One paper accepted to ECCV 2026.</span></li>
           <li><span class="news-date">2026.05</span><span class="news-text">Three papers accepted to ICML 2026. See you in Seoul.</span></li>
           <li><span class="news-date">2026.04</span><span class="news-text">HY-World 2.0 is released.</span></li>
-          <li class="news-hidden"><span class="news-date">2025.08</span><span class="news-text">Three papers accepted to SIGGRAPH Asia 2025. See you in Hong Kong.</span></li>
-          <li class="news-hidden"><span class="news-date">2025.08</span><span class="news-text">HY-World 1.0 is released.</span></li>
-          <li class="news-hidden"><span class="news-date">2025.02</span><span class="news-text">One paper accepted to CVPR 2025.</span></li>
-          <li class="news-hidden"><span class="news-date">2025.02</span><span class="news-text">One paper accepted to ICLR 2025. See you in Singapore.</span></li>
-          <li class="news-hidden"><span class="news-date">2024.04</span><span class="news-text">One paper accepted to SIGGRAPH 2024. See you in Denver.</span></li>
-          <li class="news-hidden"><span class="news-date">2023.12</span><span class="news-text">One paper accepted to AAAI 2024.</span></li>
-          <li class="news-hidden"><span class="news-date">2023.04</span><span class="news-text">One paper accepted to SIGGRAPH 2023 (Journal).</span></li>
+          <li><span class="news-date">2025.08</span><span class="news-text">Three papers accepted to SIGGRAPH Asia 2025. See you in Hong Kong.</span></li>
+          <li><span class="news-date">2025.08</span><span class="news-text">HY-World 1.0 is released.</span></li>
+          <li><span class="news-date">2025.02</span><span class="news-text">One paper accepted to CVPR 2025.</span></li>
+          <li><span class="news-date">2025.02</span><span class="news-text">One paper accepted to ICLR 2025. See you in Singapore.</span></li>
+          <li><span class="news-date">2024.04</span><span class="news-text">One paper accepted to SIGGRAPH 2024. See you in Denver.</span></li>
+          <li><span class="news-date">2023.12</span><span class="news-text">One paper accepted to AAAI 2024.</span></li>
+          <li><span class="news-date">2023.04</span><span class="news-text">One paper accepted to SIGGRAPH 2023 (Journal).</span></li>
         </ul>
         <button class="news-toggle reveal reveal-3" aria-expanded="false">Show all &nbsp;&darr;</button>
       </div>
@@ -1065,7 +1075,7 @@
                 <a href="https://arxiv.org/abs/2604.14268">arXiv</a>
                 <a href="https://3d.hunyuan.tencent.com/sceneTo3D">Demo</a>
                 <a href="https://3d-models.hunyuan.tencent.com/world/">Project</a>
-                <a class="star-link" href="https://github.com/Tencent-Hunyuan/HY-World-2.0">Code <span class="star-sep">&middot;</span> <span class="star-count" data-repo="Tencent-Hunyuan/HY-World-2.0"><i class="fas fa-star star-icon"></i>...</span></a>
+                <a class="star-link" href="https://github.com/Tencent-Hunyuan/HY-World-2.0">Code <span class="star-sep">&middot;</span> <span class="star-count" data-repo="Tencent-Hunyuan/HY-World-2.0"><i class="fas fa-star star-icon"></i>2,910</span></a>
               </div>
             </div>
           </article>
@@ -1083,7 +1093,7 @@
               <div class="media-links">
                 <a href="https://3d-models.hunyuan.tencent.com/world/world1_5/HYWorld_1.5_Tech_Report.pdf">Report</a>
                 <a href="https://3d.hunyuan.tencent.com/sceneTo3D">Demo</a>
-                <a class="star-link" href="https://github.com/Tencent-Hunyuan/HY-WorldPlay">Code <span class="star-sep">&middot;</span> <span class="star-count" data-repo="Tencent-Hunyuan/HY-WorldPlay"><i class="fas fa-star star-icon"></i>...</span></a>
+                <a class="star-link" href="https://github.com/Tencent-Hunyuan/HY-WorldPlay">Code <span class="star-sep">&middot;</span> <span class="star-count" data-repo="Tencent-Hunyuan/HY-WorldPlay"><i class="fas fa-star star-icon"></i>1,637</span></a>
               </div>
             </div>
           </article>
@@ -1101,7 +1111,7 @@
               <div class="media-links">
                 <a href="https://arxiv.org/abs/2507.21809">arXiv</a>
                 <a href="https://3d.hunyuan.tencent.com/sceneTo3D">Demo</a>
-                <a class="star-link" href="https://github.com/Tencent-Hunyuan/HunyuanWorld-1.0">Code <span class="star-sep">&middot;</span> <span class="star-count" data-repo="Tencent-Hunyuan/HunyuanWorld-1.0"><i class="fas fa-star star-icon"></i>...</span></a>
+                <a class="star-link" href="https://github.com/Tencent-Hunyuan/HunyuanWorld-1.0">Code <span class="star-sep">&middot;</span> <span class="star-count" data-repo="Tencent-Hunyuan/HunyuanWorld-1.0"><i class="fas fa-star star-icon"></i>2,994</span></a>
               </div>
             </div>
           </article>
@@ -1131,6 +1141,46 @@
 
             <article class="media-item" data-category="worldmodel">
               <div class="media-thumb">
+                <video muted autoplay loop playsinline preload="metadata" aria-label="SplatAnything Object 01 reconstruction preview">
+                  <source src="https://zju3dv.github.io/SplatAnything/images/visualization/object/1/preview.mp4" type="video/mp4">
+                </video>
+              </div>
+              <div class="media-body">
+                <h3 class="media-title"><a href="https://arxiv.org/abs/2611.08264">SplatAnything: Gaussian Spacing Normalization for Feed-forward 3DGS across Arbitrary Scenes</a></h3>
+                <p class="media-authors">Hao Yu, <strong>Zhenwei Wang</strong>, Yongzhen Hu, Yuning Gong, Junta Wu, Xiaowei Zhou, Hujun Bao, Tengfei Wang<sup>†</sup>, Chunchao Guo<sup>†</sup>, Sida Peng</p>
+                <p class="media-venue"><em>arXiv Preprint, 2026</em></p>
+                <p class="media-desc">Feed-forward Gaussian splatting with Gaussian spacing normalization across scenes.</p>
+                <div class="media-links">
+                  <a href="https://arxiv.org/abs/2611.08264">arXiv</a>
+                  <a href="https://zju3dv.github.io/SplatAnything/">Project</a>
+                  <a class="star-link" href="https://github.com/zju3dv/InfiniSplat" title="InfiniSplat series repository">Code <span class="star-sep">&middot;</span> <span class="star-count" data-repo="zju3dv/InfiniSplat"><i class="fas fa-star star-icon"></i>779</span></a>
+                  <button class="cite-btn" data-bibtex="@article{yu2026splatanything,\n  title={SplatAnything: Gaussian Spacing Normalization for Feed-Forward 3DGS across Arbitrary Scenes},\n  author={Yu, Hao and Wang, Zhenwei and Hu, Yongzhen and Gong, Yuning and Wu, Junta and Zhou, Xiaowei and Bao, Hujun and Wang, Tengfei and Guo, Chunchao and Peng, Sida},\n  journal={arXiv preprint},\n  year={2026}\n}">Cite</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="media-item" data-category="3dgen">
+              <div class="media-thumb">
+                <video muted autoplay loop playsinline preload="metadata"><source src="videos/moca.mp4" type="video/mp4"></video>
+              </div>
+              <div class="media-body">
+                <h3 class="media-title"><a href="https://arxiv.org/abs/2512.07628">MoCA: Mixture-of-Components Attention for Scalable Compositional 3D Generation</a></h3>
+                <p class="media-authors">Zhiqi Li^, Wenhuan Li^, Tengfei Wang†, <strong>Zhenwei Wang</strong>, Junta Wu, Haoyuan Wang, Yunhan Yang, Zehuan Huang, Yang Li, Peidong Liu, Chunchao Guo</p>
+                <p class="media-venue"><em>NeurIPS, 2026</em></p>
+                <p class="media-desc">Compositional 3D scene and object generation via sparse mixture-of-components attention.</p>
+                <div class="media-links">
+                  <a href="https://neurips.cc/virtual/2026/poster/153055">NeurIPS</a>
+                  <a href="https://arxiv.org/abs/2512.07628">arXiv</a>
+                  <a href="https://lizhiqi49.github.io/MoCA/">Project</a>
+                  <a class="star-link" href="https://github.com/lizhiqi49/MoCA">Code <span class="star-sep">&middot;</span> <span class="star-count" data-repo="lizhiqi49/MoCA"><i class="fas fa-star star-icon"></i>180</span></a>
+                  <button class="cite-btn" data-bibtex="@inproceedings{li2026moca,\n  title   = {MoCA: Mixture-of-Components Attention for Scalable Compositional 3D Generation},\n  author  = {Li, Zhiqi and Li, Wenhuan and Wang, Tengfei and Wang, Zhenwei and Wu, Junta and Wang, Haoyuan and Yang, Yunhan and Huang, Zehuan and Li, Yang and Liu, Peidong and Guo, Chunchao},\n  booktitle = {Advances in Neural Information Processing Systems},\n  year      = {2026}\n}">Cite</button>
+                </div>
+              </div>
+            </article>
+
+
+            <article class="media-item" data-category="worldmodel">
+              <div class="media-thumb">
                 <video muted autoplay loop playsinline preload="metadata"><source src="videos/HYWorld_2.0.mp4" type="video/mp4"></video>
               </div>
               <div class="media-body">
@@ -1142,7 +1192,7 @@
                   <a href="https://arxiv.org/abs/2604.14268">arXiv</a>
                   <a href="https://3d.hunyuan.tencent.com/sceneTo3D">Demo</a>
                   <a href="https://3d-models.hunyuan.tencent.com/world/">Project</a>
-                  <a class="star-link" href="https://github.com/Tencent-Hunyuan/HY-World-2.0">Code <span class="star-sep">&middot;</span> <span class="star-count" data-repo="Tencent-Hunyuan/HY-World-2.0"><i class="fas fa-star star-icon"></i>...</span></a>
+                  <a class="star-link" href="https://github.com/Tencent-Hunyuan/HY-World-2.0">Code <span class="star-sep">&middot;</span> <span class="star-count" data-repo="Tencent-Hunyuan/HY-World-2.0"><i class="fas fa-star star-icon"></i>2,910</span></a>
                   <button class="cite-btn" data-bibtex="@techreport{hyworld2_2026,\n  title   = {HY-World 2.0: A Multi-Modal World Model for Reconstructing, Generating, and Simulating 3D Worlds},\n  author  = {Tencent HY World Team},\n  year    = {2026},\n  url     = {https://arxiv.org/abs/2604.14268}\n}">Cite</button>
                 </div>
               </div>
@@ -1160,7 +1210,7 @@
                 <div class="media-links">
                   <a href="https://arxiv.org/abs/2607.10840">arXiv</a>
                   <a href="https://omnix4d.github.io/">Project</a>
-                  <a class="star-link" href="https://github.com/yanqinJiang/OmniX">Code <span class="star-sep">&middot;</span> <span class="star-count" data-repo="yanqinJiang/OmniX"><i class="fas fa-star star-icon"></i>...</span></a>
+                  <a class="star-link" href="https://github.com/yanqinJiang/OmniX">Code <span class="star-sep">&middot;</span> <span class="star-count" data-repo="yanqinJiang/OmniX"><i class="fas fa-star star-icon"></i>135</span></a>
                   <button class="cite-btn" data-bibtex="@inproceedings{jiang2026omnix,\n  title     = {OmniX: Any-view and Any-time 4D Reconstruction via Feed-forward Trajectory Fields},\n  author    = {Jiang, Yanqin and Wang, Tengfei and Wang, Zhenwei and Cao, Chenjie and Wu, Junta and Luo, Wenhan and Hu, Weiming and Gao, Jin and Guo, Chunchao},\n  booktitle = {ECCV},\n  year      = {2026}\n}">Cite</button>
                 </div>
               </div>
@@ -1172,15 +1222,15 @@
               </div>
               <div class="media-body">
                 <h3 class="media-title"><a href="https://arxiv.org/abs/2512.14614">WorldPlay: Towards Long-Term Geometric Consistency for Real-Time Interactive World Modeling</a></h3>
-                <p class="media-authors">Wenqiang Sun*^, Haiyu Zhang*^, Haoyuan Wang*, Junta Wu, Zehang Wang^, <strong>Zhenwei Wang</strong>, Yunhong Wang, Jun Zhang, Tengfei Wang&dagger;, Chunchao Guo</p>
+                <p class="media-authors">Wenqiang Sun*^, Haiyu Zhang*^, Haoyuan Wang*, Junta Wu, Zehan Wang^, <strong>Zhenwei Wang</strong>, Yunhong Wang, Jun Zhang, Tengfei Wang&dagger;, Chunchao Guo</p>
                 <p class="media-venue"><em>ICML, 2026</em></p>
                 <p class="media-desc">Real-time interactive world model with long-term geometric memory.</p>
                 <div class="media-links">
                   <a href="https://arxiv.org/abs/2512.14614">arXiv</a>
                   <a href="https://3d-models.hunyuan.tencent.com/world/">Project</a>
                   <a href="https://3d.hunyuan.tencent.com/sceneTo3D">Demo</a>
-                  <a class="star-link" href="https://github.com/Tencent-Hunyuan/HY-WorldPlay">Code <span class="star-sep">&middot;</span> <span class="star-count" data-repo="Tencent-Hunyuan/HY-WorldPlay"><i class="fas fa-star star-icon"></i>...</span></a>
-                  <button class="cite-btn" data-bibtex="@article{sun2025worldplay,\n  title   = {WorldPlay: Towards Long-Term Geometric Consistency for Real-Time Interactive World Modeling},\n  author  = {Sun, Wenqiang and Zhang, Haiyu and Wang, Haoyuan and Wu, Junta and Wang, Zehang and Wang, Zhenwei and Wang, Yunhong and Zhang, Jun and Wang, Tengfei and Guo, Chunchao},\n  journal = {arXiv preprint arXiv:2512.14614},\n  year    = {2025}\n}">Cite</button>
+                  <a class="star-link" href="https://github.com/Tencent-Hunyuan/HY-WorldPlay">Code <span class="star-sep">&middot;</span> <span class="star-count" data-repo="Tencent-Hunyuan/HY-WorldPlay"><i class="fas fa-star star-icon"></i>1,637</span></a>
+                  <button class="cite-btn" data-bibtex="@inproceedings{sun2026worldplay,\n  title = {WorldPlay: Towards Long-Term Geometric Consistency for Real-Time Interactive World Modeling},\n  author = {Sun, Wenqiang and Zhang, Haiyu and Wang, Haoyuan and Wu, Junta and Wang, Zehan and Wang, Zhenwei and Wang, Yunhong and Zhang, Jun and Wang, Tengfei and Guo, Chunchao},\n  booktitle = {Proceedings of the 43rd International Conference on Machine Learning},\n  year = {2026},\n  volume = {306},\n  pages = {117501--117523},\n  url = {https://proceedings.mlr.press/v306/sun26az.html}\n}">Cite</button>
                 </div>
               </div>
             </article>
@@ -1198,8 +1248,8 @@
                   <a href="https://arxiv.org/abs/2510.10726">arXiv</a>
                   <a href="https://3d-models.hunyuan.tencent.com/world/">Project</a>
                   <a href="https://huggingface.co/spaces/tencent/HunyuanWorld-Mirror">Demo</a>
-                  <a class="star-link" href="https://github.com/Tencent-Hunyuan/HunyuanWorld-Mirror">Code <span class="star-sep">&middot;</span> <span class="star-count" data-repo="Tencent-Hunyuan/HunyuanWorld-Mirror"><i class="fas fa-star star-icon"></i>...</span></a>
-                  <button class="cite-btn" data-bibtex="@article{liu2025worldmirror,\n  title   = {WorldMirror: Universal 3D World Reconstruction with Any-Prior Prompting},\n  author  = {Liu, Yifan and Min, Zhiyuan and Wang, Zhenwei and Wu, Junta and Wang, Tengfei and Yuan, Yixuan and Luo, Yawei and Guo, Chunchao},\n  journal = {arXiv preprint arXiv:2510.10726},\n  year    = {2025}\n}">Cite</button>
+                  <a class="star-link" href="https://github.com/Tencent-Hunyuan/HunyuanWorld-Mirror">Code <span class="star-sep">&middot;</span> <span class="star-count" data-repo="Tencent-Hunyuan/HunyuanWorld-Mirror"><i class="fas fa-star star-icon"></i>1,235</span></a>
+                  <button class="cite-btn" data-bibtex="@inproceedings{liu2026worldmirror,\n  title = {WorldMirror: Universal 3D World Reconstruction with Any-Prior Prompting},\n  author = {Liu, Yifan and Min, Zhiyuan and Wang, Zhenwei and Wu, Junta and Wang, Tengfei and Yuan, Yixuan and Luo, Yawei and Guo, Chunchao},\n  booktitle = {Proceedings of the 43rd International Conference on Machine Learning},\n  year = {2026},\n  volume = {306},\n  pages = {77828--77850},\n  url = {https://proceedings.mlr.press/v306/liu26cw.html}\n}">Cite</button>
                 </div>
               </div>
             </article>
@@ -1210,14 +1260,14 @@
               </div>
               <div class="media-body">
                 <h3 class="media-title"><a href="https://arxiv.org/abs/2602.09022">WorldCompass: Reinforcement Learning for Long-Horizon World Models</a></h3>
-                <p class="media-authors">Zehan Wang^, Tengfei Wang&dagger;, Haiyu Zhang^, Xuhui Zuo, Junta Wu, Haoyuan Wang, Wenqiang Sun^, <strong>Zhenwei Wang</strong>, Chenjie Cao, Hengshuang Zhao, Chunchao Guo</p>
+                <p class="media-authors">Zehan Wang^, Tengfei Wang&dagger;, Haiyu Zhang^, Xuhui Zuo, Junta Wu, Haoyuan Wang, Wenqiang Sun^, <strong>Zhenwei Wang</strong>, Chenjie Cao, Hengshuang Zhao, Chunchao Guo, Zhou Zhao</p>
                 <p class="media-venue"><em>ICML, 2026</em></p>
                 <p class="media-desc">GRPO-style RL post-training for long-horizon interactive world models.</p>
                 <div class="media-links">
                   <a href="https://arxiv.org/abs/2602.09022">arXiv</a>
                   <a href="https://3d-models.hunyuan.tencent.com/world/">Project</a>
-                  <a class="star-link" href="https://github.com/Tencent-Hunyuan/HY-WorldPlay">Code <span class="star-sep">&middot;</span> <span class="star-count" data-repo="Tencent-Hunyuan/HY-WorldPlay"><i class="fas fa-star star-icon"></i>...</span></a>
-                  <button class="cite-btn" data-bibtex="@article{wang2026worldcompass,\n  title   = {WorldCompass: Reinforcement Learning for Long-Horizon World Models},\n  author  = {Wang, Zehan and Wang, Tengfei and Zhang, Haiyu and Zuo, Xuhui and Wu, Junta and Wang, Haoyuan and Sun, Wenqiang and Wang, Zhenwei and Cao, Chenjie and Zhao, Hengshuang and Guo, Chunchao and Zhao, Zhou},\n  journal = {arXiv preprint arXiv:2602.09022},\n  year    = {2026}\n}">Cite</button>
+                  <a class="star-link" href="https://github.com/Tencent-Hunyuan/HY-WorldPlay">Code <span class="star-sep">&middot;</span> <span class="star-count" data-repo="Tencent-Hunyuan/HY-WorldPlay"><i class="fas fa-star star-icon"></i>1,637</span></a>
+                  <button class="cite-btn" data-bibtex="@inproceedings{wang2026worldcompass,\n  title = {WorldCompass: Reinforcement Learning for Long-Horizon World Models},\n  author = {Wang, Zehan and Wang, Tengfei and Zhang, Haiyu and Zuo, Xuhui and Wu, Junta and Wang, Haoyuan and Sun, Wenqiang and Wang, Zhenwei and Cao, Chenjie and Zhao, Hengshuang and Guo, Chunchao and Zhao, Zhou},\n  booktitle = {Proceedings of the 43rd International Conference on Machine Learning},\n  year = {2026},\n  volume = {306},\n  pages = {131140--131155},\n  url = {https://proceedings.mlr.press/v306/wang26iu.html}\n}">Cite</button>
                 </div>
               </div>
             </article>
@@ -1229,23 +1279,6 @@
           <div class="year-header"><span class="y">2025</span><span class="line"></span></div>
           <div class="media-list">
 
-            <article class="media-item" data-category="3dgen">
-              <div class="media-thumb">
-                <video muted autoplay loop playsinline preload="metadata"><source src="videos/moca.mp4" type="video/mp4"></video>
-              </div>
-              <div class="media-body">
-                <h3 class="media-title"><a href="https://arxiv.org/abs/2512.07628">MoCA: Mixture-of-Components Attention for Scalable Compositional 3D Generation</a></h3>
-                <p class="media-authors">Zhiqi Li^, Wenhuan Li^, Tengfei Wang†, <strong>Zhenwei Wang</strong>, Junta Wu, Haoyuan Wang, Yunhan Yang, Zehuan Huang, Yang Li, Peidong Liu, Chunchao Guo</p>
-                <p class="media-venue"><em>Preprint, 2025</em></p>
-                <p class="media-desc">Compositional 3D scene and object generation via sparse mixture-of-components attention.</p>
-                <div class="media-links">
-                  <a href="https://arxiv.org/abs/2512.07628">arXiv</a>
-                  <a href="https://lizhiqi49.github.io/MoCA/">Project</a>
-                  <a class="star-link" href="https://github.com/lizhiqi49/MoCA">Code <span class="star-sep">&middot;</span> <span class="star-count" data-repo="lizhiqi49/MoCA"><i class="fas fa-star star-icon"></i>...</span></a>
-                  <button class="cite-btn" data-bibtex="@article{li2025moca,\n  title   = {MoCA: Mixture-of-Components Attention for Scalable Compositional 3D Generation},\n  author  = {Li, Zhiqi and Li, Wenhuan and Wang, Tengfei and Wang, Zhenwei and Wu, Junta and Wang, Haoyuan and Yang, Yunhan and Huang, Zehuan and Li, Yang and Liu, Peidong and Guo, Chunchao},\n  journal = {arXiv preprint arXiv:2512.07628},\n  year    = {2025}\n}">Cite</button>
-                </div>
-              </div>
-            </article>
 
             <article class="media-item" data-category="3dgen">
               <div class="media-thumb">
@@ -1259,8 +1292,8 @@
                 <div class="media-links">
                   <a href="https://arxiv.org/abs/2509.13301">arXiv</a>
                   <a href="https://stylesculptor.github.io">Project</a>
-                  <a class="star-link" href="https://github.com/quzefan/StyleSculptor/">Code <span class="star-sep">&middot;</span> <span class="star-count" data-repo="quzefan/StyleSculptor"><i class="fas fa-star star-icon"></i>...</span></a>
-                  <button class="cite-btn" data-bibtex="@article{qu2025stylesculptor,\n  title   = {StyleSculptor: Zero-Shot Style-Controllable 3D Asset Generation with Texture-Geometry Dual Guidance},\n  author  = {Qu, Zefan and Wang, Zhenwei and Wang, Haoyuan and Xu, Ke and Hancke, Gerhard and Lau, Rynson W.H.},\n  journal = {arXiv preprint arXiv:2509.13301},\n  year    = {2025}\n}">Cite</button>
+                  <a class="star-link" href="https://github.com/quzefan/StyleSculptor/">Code <span class="star-sep">&middot;</span> <span class="star-count" data-repo="quzefan/StyleSculptor"><i class="fas fa-star star-icon"></i>50</span></a>
+                  <button class="cite-btn" data-bibtex="@inproceedings{qu2025stylesculptor,\n  title   = {StyleSculptor: Zero-Shot Style-Controllable 3D Asset Generation with Texture-Geometry Dual Guidance},\n  author  = {Qu, Zefan and Wang, Zhenwei and Wang, Haoyuan and Xu, Ke and Hancke, Gerhard and Lau, Rynson W.H.},\n  booktitle = {Proceedings of the SIGGRAPH Asia 2025 Conference Papers},\n  doi = {10.1145/3757377.3763929},\n  year    = {2025}\n}">Cite</button>
                 </div>
               </div>
             </article>
@@ -1272,13 +1305,13 @@
               <div class="media-body">
                 <h3 class="media-title"><a href="https://arxiv.org/abs/2506.04225">Voyager: Long-Range and World-Consistent Video Diffusion for Explorable 3D Scene Generation</a></h3>
                 <p class="media-authors">Tianyu Huang*, Wangguandong Zheng*, Tengfei Wang, Yuhao Liu, <strong>Zhenwei Wang</strong>, Junta Wu, Jie Jiang, Hui Li, Rynson W.H. Lau, Wangmeng Zuo, Chunchao Guo</p>
-                <p class="media-venue"><em>ACM TOG (Proc. SIGGRAPH 2025, Journal), 2025</em></p>
+                <p class="media-venue"><em>ACM Transactions on Graphics (SIGGRAPH Asia), 2025</em></p>
                 <p class="media-desc">Long-range 3D world exploration powered by RGB-D video diffusion.</p>
                 <div class="media-links">
                   <a href="https://arxiv.org/abs/2506.04225">arXiv</a>
                   <a href="https://3d-models.hunyuan.tencent.com/world/">Project</a>
-                  <a class="star-link" href="https://github.com/Tencent-Hunyuan/HunyuanWorld-Voyager">Code <span class="star-sep">&middot;</span> <span class="star-count" data-repo="Tencent-Hunyuan/HunyuanWorld-Voyager"><i class="fas fa-star star-icon"></i>...</span></a>
-                  <button class="cite-btn" data-bibtex="@article{huang2025voyager,\n  title   = {Voyager: Long-Range and World-Consistent Video Diffusion for Explorable 3D Scene Generation},\n  author  = {Huang, Tianyu and Zheng, Wangguandong and Wang, Tengfei and Liu, Yuhao and Wang, Zhenwei and Wu, Junta and Jiang, Jie and Li, Hui and Lau, Rynson W.H. and Zuo, Wangmeng and Guo, Chunchao},\n  journal = {ACM Transactions on Graphics (SIGGRAPH Asia)},\n  year    = {2025}\n}">Cite</button>
+                  <a class="star-link" href="https://github.com/Tencent-Hunyuan/HunyuanWorld-Voyager">Code <span class="star-sep">&middot;</span> <span class="star-count" data-repo="Tencent-Hunyuan/HunyuanWorld-Voyager"><i class="fas fa-star star-icon"></i>1,611</span></a>
+                  <button class="cite-btn" data-bibtex="@article{huang2025voyager,\n  title   = {Voyager: Long-Range and World-Consistent Video Diffusion for Explorable 3D Scene Generation},\n  author  = {Huang, Tianyu and Zheng, Wangguandong and Wang, Tengfei and Liu, Yuhao and Wang, Zhenwei and Wu, Junta and Jiang, Jie and Li, Hui and Lau, Rynson W.H. and Zuo, Wangmeng and Guo, Chunchao},\n  journal = {ACM Transactions on Graphics},\n  volume = {44},\n  number = {6},\n  doi = {10.1145/3763330},\n  year    = {2025}\n}">Cite</button>
                 </div>
               </div>
             </article>
@@ -1295,7 +1328,7 @@
                 <div class="media-links">
                   <a href="https://arxiv.org/abs/2506.22432">arXiv</a>
                   <a href="https://shapeformotion.github.io/">Project</a>
-                  <a class="star-link" href="https://github.com/yuhaoliu7456/Shape-for-Motion">Code <span class="star-sep">&middot;</span> <span class="star-count" data-repo="yuhaoliu7456/Shape-for-Motion"><i class="fas fa-star star-icon"></i>...</span></a>
+                  <a class="star-link" href="https://github.com/yuhaoliu7456/Shape-for-Motion">Code <span class="star-sep">&middot;</span> <span class="star-count" data-repo="yuhaoliu7456/Shape-for-Motion"><i class="fas fa-star star-icon"></i>60</span></a>
                   <button class="cite-btn" data-bibtex="@inproceedings{liu2025shapeformotion,\n  title     = {Shape-for-Motion: Precise and Consistent Video Editing with 3D Proxy},\n  author    = {Liu, Yuhao and Wang, Tengfei and Liu, Fang and Wang, Zhenwei and Lau, Rynson W.H.},\n  booktitle = {ACM SIGGRAPH Asia},\n  year      = {2025}\n}">Cite</button>
                 </div>
               </div>
@@ -1306,14 +1339,14 @@
                 <video muted autoplay loop playsinline preload="metadata"><source src="videos/mage.mp4" type="video/mp4"></video>
               </div>
               <div class="media-body">
-                <h3 class="media-title"><a href="https://www.whyy.site/paper/mage">MAGE: Single Image to Material-Aware 3D via the Multi-View G-Buffer Estimation Model</a></h3>
+                <h3 class="media-title"><a href="https://whyy.site/paper/mage/">MAGE: Single Image to Material-Aware 3D via the Multi-View G-Buffer Estimation Model</a></h3>
                 <p class="media-authors">Haoyuan Wang*, <strong>Zhenwei Wang*</strong>, Xiaoxiao Long, Cheng Lin, Gerhard Hancke, Rynson W.H. Lau</p>
                 <p class="media-venue"><em>CVPR, 2025</em></p>
                 <p class="media-desc">Single-image, material-aware 3D reconstruction via G-buffer estimation.</p>
                 <div class="media-links">
                   <a href="https://openaccess.thecvf.com/content/CVPR2025/papers/Wang_MAGE__Single_Image_to_Material-Aware_3D_via_the_Multi-View_CVPR_2025_paper.pdf">PDF</a>
-                  <a href="https://www.whyy.site/paper/mage">Project</a>
-                  <a class="star-link" href="https://github.com/onpix/mage">Code <span class="star-sep">&middot;</span> <span class="star-count" data-repo="onpix/mage"><i class="fas fa-star star-icon"></i>...</span></a>
+                  <a href="https://whyy.site/paper/mage/">Project</a>
+                  <a class="star-link" href="https://github.com/onpix/mage">Code <span class="star-sep">&middot;</span> <span class="star-count" data-repo="onpix/mage"><i class="fas fa-star star-icon"></i>23</span></a>
                   <button class="cite-btn" data-bibtex="@inproceedings{wang2025mage,\n  title     = {MAGE: Single Image to Material-Aware 3D via the Multi-View G-Buffer Estimation Model},\n  author    = {Wang, Haoyuan and Wang, Zhenwei and Long, Xiaoxiao and Lin, Cheng and Hancke, Gerhard and Lau, Rynson W.H.},\n  booktitle = {CVPR},\n  year      = {2025}\n}">Cite</button>
                 </div>
               </div>
@@ -1332,7 +1365,7 @@
                   <a href="https://arxiv.org/abs/2409.11406">arXiv</a>
                   <a href="https://RAG-3D.github.io/">Project</a>
                   <a href="https://youtu.be/MFnHgBWI7Nc?si=TTt8UqUOU8ZHZDNq">Video</a>
-                  <a class="star-link" href="https://github.com/3DTopia/Phidias-Diffusion">Code <span class="star-sep">&middot;</span> <span class="star-count" data-repo="3DTopia/Phidias-Diffusion"><i class="fas fa-star star-icon"></i>...</span></a>
+                  <a class="star-link" href="https://github.com/3DTopia/Phidias-Diffusion">Code <span class="star-sep">&middot;</span> <span class="star-count" data-repo="3DTopia/Phidias-Diffusion"><i class="fas fa-star star-icon"></i>298</span></a>
                   <button class="cite-btn" data-bibtex="@inproceedings{wang2025phidias,\n  title     = {Phidias: A Generative Model for Creating 3D Content from Text, Image, and 3D Conditions with Reference-Augmented Diffusion},\n  author    = {Wang, Zhenwei and Wang, Tengfei and He, Zexin and Hancke, Gerhard and Liu, Ziwei and Lau, Rynson W.H.},\n  booktitle = {ICLR},\n  year      = {2025}\n}">Cite</button>
                 </div>
               </div>
@@ -1359,7 +1392,7 @@
                   <a href="https://arxiv.org/abs/2403.15383">arXiv</a>
                   <a href="https://3dthemestation.github.io/">Project</a>
                   <a href="https://youtu.be/q6afxQXRl_o?si=tTxzVfyxu5fblAWC">Video</a>
-                  <a class="star-link" href="https://github.com/3DTopia/ThemeStation">Code <span class="star-sep">&middot;</span> <span class="star-count" data-repo="3DTopia/ThemeStation"><i class="fas fa-star star-icon"></i>...</span></a>
+                  <a class="star-link" href="https://github.com/3DTopia/ThemeStation">Code <span class="star-sep">&middot;</span> <span class="star-count" data-repo="3DTopia/ThemeStation"><i class="fas fa-star star-icon"></i>219</span></a>
                   <button class="cite-btn" data-bibtex="@inproceedings{wang2024themestation,\n  title     = {ThemeStation: Generating Theme-Aware 3D Assets from Few Exemplars},\n  author    = {Wang, Zhenwei and Wang, Tengfei and Hancke, Gerhard and Liu, Ziwei and Lau, Rynson W.H.},\n  booktitle = {ACM SIGGRAPH},\n  year      = {2024}\n}">Cite</button>
                 </div>
               </div>
@@ -1376,7 +1409,7 @@
                 <p class="media-desc">Shadow removal that restores degraded textures conditioned on recovered illumination.</p>
                 <div class="media-links">
                   <a href="https://arxiv.org/abs/2402.00341">arXiv</a>
-                  <a href="https://yuhaoliu7456.github.io/projects/RRL-Net/index.html">Project</a>
+                  <a class="star-link" href="https://github.com/yuhaoliu7456/RRL-Net">Project <span class="star-sep">&middot;</span> <span class="star-count" data-repo="yuhaoliu7456/RRL-Net"><i class="fas fa-star star-icon"></i>5</span></a>
                   <button class="cite-btn" data-bibtex="@inproceedings{liu2024recasting,\n  title     = {Recasting Regional Lighting for Shadow Removal},\n  author    = {Liu, Yuhao and Ke, Zhanghan and Xu, Ke and Liu, Fang and Wang, Zhenwei and Lau, Rynson W.H.},\n  booktitle = {AAAI},\n  year      = {2024}\n}">Cite</button>
                 </div>
               </div>
@@ -1425,9 +1458,9 @@
           <div class="cv-block">
             <h3>Experience</h3>
             <ul class="cv-list">
-              <li><span class="role"><strong>Researcher</strong>, Tencent HY World</span><span class="when">2025.08 &mdash; present</span></li>
-              <li><span class="role"><strong>Research Intern</strong>, Tencent HY World</span><span class="when">2025.04 &mdash; 2025.07</span></li>
-              <li><span class="role"><strong>Visiting Scholar</strong>, Harvard University, VCG Group</span><span class="when">2024.10 &mdash; 2025.02</span></li>
+              <li><span class="role"><strong>Research Scientist</strong>, Tencent Hunyuan, HY World Model Team</span><span class="when">2025.08 &mdash; present</span></li>
+              <li><span class="role"><strong>Research Intern</strong>, Tencent Hunyuan, 3D AIGC</span><span class="when">2025.04 &mdash; 2025.07</span></li>
+              <li><span class="role"><strong>Visiting Scholar</strong>, Harvard Visual Computing Group</span><span class="when">2024.10 &mdash; 2025.02</span></li>
               <li><span class="role"><strong>Research Intern</strong>, Shanghai AI Laboratory, 3D AIGC Team</span><span class="when">2023.09 &mdash; 2024.10</span></li>
             </ul>
           </div>
@@ -1435,18 +1468,15 @@
           <div class="cv-block">
             <h3>Awards</h3>
             <ul class="cv-list">
+              <li><span class="role">Tencent Technology Breakthrough Award</span><span class="when">2025</span></li>
               <li><span class="role">Outstanding Academic Performance Award, CityU</span><span class="when">2023, 2024</span></li>
-              <li><span class="role">Outstanding Graduate, Xiamen University</span><span class="when">2020</span></li>
-              <li><span class="role">Outstanding Student, Xiamen University</span><span class="when">2019, 2020</span></li>
-              <li><span class="role">Huang Xilie Scholarship (Top 2%)</span><span class="when">2019, 2020</span></li>
-              <li><span class="role">First-Class Scholarship (Top 3%)</span><span class="when">2018</span></li>
             </ul>
           </div>
 
           <div class="cv-block" style="grid-column: 1 / -1;">
             <h3>Services</h3>
             <div class="cv-plain">
-              <p><span class="label">Reviewer</span> &middot; SIGGRAPH, 3DV, CVPR, ECCV, ICLR, ICML, TOG, TVCG, IJCV</p>
+              <p><span class="label">Reviewer</span> &middot; SIGGRAPH, SIGGRAPH Asia, 3DV, CVPR, ECCV, ICLR, ICML, TOG, TVCG, IJCV</p>
               <p><span class="label">Teaching Assistant</span> &middot; Virtual Reality Technologies and Applications <a href="https://www.cs.cityu.edu.hk/~rynson/info-vr/vr.html">(CS4188 / CS5188)</a></p>
             </div>
           </div>
@@ -1459,7 +1489,7 @@
 
   <footer>
     <div class="footer-inner">
-      <span>&copy; Zhenwei Wang &nbsp;&middot;&nbsp; May 2026</span>
+      <span>&copy; Zhenwei Wang &nbsp;&middot;&nbsp; November 2026</span>
       <span id="visitCount">
         <script type="text/javascript">
           var sc_project = 12961588;
@@ -1585,8 +1615,7 @@
       if (!spans.length) return;
       var TTL = 6 * 60 * 60 * 1000;
       function fmt(n) {
-        if (n >= 1000) return (n / 1000).toFixed(n >= 10000 ? 0 : 1).replace(/\.0$/, '') + 'K';
-        return String(n);
+        return n.toLocaleString('en-US');
       }
       function render(el, n) { el.innerHTML = '<i class="fas fa-star star-icon"></i>' + fmt(n); }
       spans.forEach(function (el) {
