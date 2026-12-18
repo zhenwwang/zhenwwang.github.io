@@ -1,0 +1,85 @@
+[
+  {
+    "date": "2026.12",
+    "works": [
+      "splatanything",
+      "worldexpand"
+    ]
+  },
+  {
+    "date": "2026.09",
+    "works": [
+      "moca"
+    ]
+  },
+  {
+    "date": "2026.06",
+    "works": [
+      "omnix"
+    ]
+  },
+  {
+    "date": "2026.05",
+    "works": [
+      "worldplay",
+      "worldmirror",
+      "worldcompass"
+    ],
+    "city": "Seoul"
+  },
+  {
+    "date": "2026.04",
+    "works": [
+      "hy-world-2"
+    ],
+    "release": true
+  },
+  {
+    "date": "2025.08",
+    "works": [
+      "stylesculptor",
+      "voyager",
+      "shape-for-motion"
+    ],
+    "city": "Hong Kong"
+  },
+  {
+    "date": "2025.08",
+    "works": [
+      "hy-world-1"
+    ],
+    "release": true
+  },
+  {
+    "date": "2025.02",
+    "works": [
+      "mage"
+    ]
+  },
+  {
+    "date": "2025.02",
+    "works": [
+      "phidias"
+    ],
+    "city": "Singapore"
+  },
+  {
+    "date": "2024.04",
+    "works": [
+      "themestation"
+    ],
+    "city": "Denver"
+  },
+  {
+    "date": "2023.12",
+    "works": [
+      "rrl-net"
+    ]
+  },
+  {
+    "date": "2023.04",
+    "works": [
+      "langrecol"
+    ]
+  }
+]
