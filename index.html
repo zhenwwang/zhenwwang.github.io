@@ -1037,6 +1037,7 @@
         <h2 class="section-title reveal">News</h2>
         <div class="section-rule reveal reveal-1"></div>
         <ul class="news-list reveal reveal-2">
+          <li><span class="news-date">2026.12</span><span class="news-text">Two papers accepted to ICLR 2027.</span></li>
           <li><span class="news-date">2026.09</span><span class="news-text">One paper accepted to NeurIPS 2026.</span></li>
           <li><span class="news-date">2026.06</span><span class="news-text">One paper accepted to ECCV 2026.</span></li>
           <li><span class="news-date">2026.05</span><span class="news-text">Three papers accepted to ICML 2026. See you in Seoul.</span></li>
@@ -1129,37 +1130,65 @@
         <div class="pub-controls reveal reveal-2">
           <button class="filter-btn active" data-filter="all">All</button>
           <button class="filter-btn" data-filter="worldmodel">World Models</button>
-          <button class="filter-btn" data-filter="3dgen">3D Generation</button>
+          <button class="filter-btn" data-filter="vision3d4d">3D/4D Vision</button>
           <button class="filter-btn" data-filter="imgvid">Image &amp; Video</button>
         </div>
         <p class="pub-note reveal reveal-2">*equal contribution &nbsp;&middot;&nbsp; ^intern &nbsp;&middot;&nbsp; †corresponding author</p>
+
+        <!-- 2027 -->
+        <div class="year-group" data-year="2027">
+          <div class="year-header"><span class="y">2027</span><span class="line"></span></div>
+          <div class="media-list">
+
+            <article class="media-item" data-category="worldmodel vision3d4d">
+              <div class="media-thumb">
+                <video muted autoplay loop playsinline preload="metadata" width="800" height="450" aria-label="WorldExpand teaser showing green mountain cliffs followed by a volcanic landscape">
+                  <source src="videos/worldexpand.mp4" type="video/mp4">
+                </video>
+              </div>
+              <div class="media-body">
+                <h3 class="media-title"><a href="https://arxiv.org/abs/2611.34810">WorldExpand: Building Coherent 3D Worlds via Sparse Joint Panoramic Expansion</a></h3>
+                <p class="media-authors">Yuyang Yin, Chenjie Cao, Xuhui Zuo, Yuning Gong, Pengfei Wang, Junta Wu, <strong>Zhenwei Wang</strong>, Yao Zhao, Tengfei Wang<sup>†</sup>, Yunchao Wei<sup>†</sup>, Chunchao Guo<sup>†</sup></p>
+                <p class="media-venue"><em>ICLR, 2027</em></p>
+                <p class="media-desc">Expand a 3D world by jointly generating panoramas at a few carefully chosen viewpoints.</p>
+                <div class="media-links">
+                  <a href="https://arxiv.org/abs/2611.34810">arXiv</a>
+                  <a href="https://yuyangyin.github.io/WorldExpand_web/">Project</a>
+                  <a class="star-link" href="https://github.com/YuyangYin/WorldExpand">Code <span class="star-sep">&middot;</span> <span class="star-count" data-repo="YuyangYin/WorldExpand"><i class="fas fa-star star-icon"></i>15</span></a>
+                  <button class="cite-btn" data-bibtex="@inproceedings{yin2027worldexpand,\n  title = {WorldExpand: Building Coherent 3D Worlds via Sparse Joint Panoramic Expansion},\n  author = {Yin, Yuyang and Cao, Chenjie and Zuo, Xuhui and Gong, Yuning and Wang, Pengfei and Wu, Junta and Wang, Zhenwei and Zhao, Yao and Wang, Tengfei and Wei, Yunchao and Guo, Chunchao},\n  booktitle = {International Conference on Learning Representations},\n  year = {2027}\n}">Cite</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="media-item" data-category="worldmodel vision3d4d">
+              <div class="media-thumb">
+                <video muted autoplay loop playsinline preload="metadata" width="800" height="450" aria-label="SplatAnything reconstructions of Pano 04 followed by Object 01">
+                  <source src="videos/splatanything.mp4" type="video/mp4">
+                </video>
+              </div>
+              <div class="media-body">
+                <h3 class="media-title"><a href="https://arxiv.org/abs/2611.08264">SplatAnything: Gaussian Spacing Normalization for Feed-forward 3DGS across Arbitrary Scenes</a></h3>
+                <p class="media-authors">Hao Yu, <strong>Zhenwei Wang</strong>, Yongzhen Hu, Yuning Gong, Junta Wu, Xiaowei Zhou, Hujun Bao, Tengfei Wang<sup>†</sup>, Chunchao Guo<sup>†</sup>, Sida Peng</p>
+                <p class="media-venue"><em>ICLR, 2027</em></p>
+                <p class="media-desc">Feed-forward Gaussian splatting with Gaussian spacing normalization across scenes.</p>
+                <div class="media-links">
+                  <a href="https://arxiv.org/abs/2611.08264">arXiv</a>
+                  <a href="https://zju3dv.github.io/SplatAnything/">Project</a>
+                  <a class="star-link" href="https://github.com/zju3dv/InfiniSplat" title="InfiniSplat series repository">Code <span class="star-sep">&middot;</span> <span class="star-count" data-repo="zju3dv/InfiniSplat"><i class="fas fa-star star-icon"></i>779</span></a>
+                  <button class="cite-btn" data-bibtex="@inproceedings{yu2027splatanything,\n  title = {SplatAnything: Gaussian Spacing Normalization for Feed-Forward 3DGS across Arbitrary Scenes},\n  author = {Yu, Hao and Wang, Zhenwei and Hu, Yongzhen and Gong, Yuning and Wu, Junta and Zhou, Xiaowei and Bao, Hujun and Wang, Tengfei and Guo, Chunchao and Peng, Sida},\n  booktitle = {International Conference on Learning Representations},\n  year = {2027}\n}">Cite</button>
+                </div>
+              </div>
+            </article>
+
+          </div>
+        </div>
 
         <!-- 2026 -->
         <div class="year-group" data-year="2026">
           <div class="year-header"><span class="y">2026</span><span class="line"></span></div>
           <div class="media-list">
 
-            <article class="media-item" data-category="worldmodel">
-              <div class="media-thumb">
-                <video muted autoplay loop playsinline preload="metadata" aria-label="SplatAnything Object 01 reconstruction preview">
-                  <source src="https://zju3dv.github.io/SplatAnything/images/visualization/object/1/preview.mp4" type="video/mp4">
-                </video>
-              </div>
-              <div class="media-body">
-                <h3 class="media-title"><a href="https://arxiv.org/abs/2611.08264">SplatAnything: Gaussian Spacing Normalization for Feed-forward 3DGS across Arbitrary Scenes</a></h3>
-                <p class="media-authors">Hao Yu, <strong>Zhenwei Wang</strong>, Yongzhen Hu, Yuning Gong, Junta Wu, Xiaowei Zhou, Hujun Bao, Tengfei Wang<sup>†</sup>, Chunchao Guo<sup>†</sup>, Sida Peng</p>
-                <p class="media-venue"><em>arXiv Preprint, 2026</em></p>
-                <p class="media-desc">Feed-forward Gaussian splatting with Gaussian spacing normalization across scenes.</p>
-                <div class="media-links">
-                  <a href="https://arxiv.org/abs/2611.08264">arXiv</a>
-                  <a href="https://zju3dv.github.io/SplatAnything/">Project</a>
-                  <a class="star-link" href="https://github.com/zju3dv/InfiniSplat" title="InfiniSplat series repository">Code <span class="star-sep">&middot;</span> <span class="star-count" data-repo="zju3dv/InfiniSplat"><i class="fas fa-star star-icon"></i>779</span></a>
-                  <button class="cite-btn" data-bibtex="@article{yu2026splatanything,\n  title={SplatAnything: Gaussian Spacing Normalization for Feed-Forward 3DGS across Arbitrary Scenes},\n  author={Yu, Hao and Wang, Zhenwei and Hu, Yongzhen and Gong, Yuning and Wu, Junta and Zhou, Xiaowei and Bao, Hujun and Wang, Tengfei and Guo, Chunchao and Peng, Sida},\n  journal={arXiv preprint},\n  year={2026}\n}">Cite</button>
-                </div>
-              </div>
-            </article>
-
-            <article class="media-item" data-category="3dgen">
+            <article class="media-item" data-category="vision3d4d">
               <div class="media-thumb">
                 <video muted autoplay loop playsinline preload="metadata"><source src="videos/moca.mp4" type="video/mp4"></video>
               </div>
@@ -1179,7 +1208,7 @@
             </article>
 
 
-            <article class="media-item" data-category="worldmodel">
+            <article class="media-item" data-category="worldmodel vision3d4d">
               <div class="media-thumb">
                 <video muted autoplay loop playsinline preload="metadata"><source src="videos/HYWorld_2.0.mp4" type="video/mp4"></video>
               </div>
@@ -1198,7 +1227,7 @@
               </div>
             </article>
             
-            <article class="media-item" data-category="worldmodel">
+            <article class="media-item" data-category="vision3d4d">
               <div class="media-thumb">
                 <video muted autoplay loop playsinline preload="metadata"><source src="videos/omnix.mp4" type="video/mp4"></video>
               </div>
@@ -1216,7 +1245,7 @@
               </div>
             </article>
 
-            <article class="media-item" data-category="worldmodel">
+            <article class="media-item" data-category="worldmodel imgvid">
               <div class="media-thumb">
                 <video muted autoplay loop playsinline preload="metadata"><source src="videos/worldplay.mp4" type="video/mp4"></video>
               </div>
@@ -1235,7 +1264,7 @@
               </div>
             </article>
 
-            <article class="media-item" data-category="worldmodel">
+            <article class="media-item" data-category="worldmodel vision3d4d">
               <div class="media-thumb">
                 <video muted autoplay loop playsinline preload="metadata"><source src="videos/worldmirror.mp4" type="video/mp4"></video>
               </div>
@@ -1254,7 +1283,7 @@
               </div>
             </article>
 
-            <article class="media-item" data-category="worldmodel">
+            <article class="media-item" data-category="worldmodel imgvid">
               <div class="media-thumb">
                 <img src="images/world_compass.png" alt="WorldCompass">
               </div>
@@ -1280,7 +1309,7 @@
           <div class="media-list">
 
 
-            <article class="media-item" data-category="3dgen">
+            <article class="media-item" data-category="vision3d4d">
               <div class="media-thumb">
                 <video muted autoplay loop playsinline preload="metadata"><source src="videos/style_sculptor.mp4" type="video/mp4"></video>
               </div>
@@ -1298,7 +1327,7 @@
               </div>
             </article>
 
-            <article class="media-item" data-category="worldmodel">
+            <article class="media-item" data-category="worldmodel vision3d4d imgvid">
               <div class="media-thumb">
                 <video muted autoplay loop playsinline preload="metadata"><source src="videos/voyager.mp4" type="video/mp4"></video>
               </div>
@@ -1316,7 +1345,7 @@
               </div>
             </article>
 
-            <article class="media-item" data-category="imgvid">
+            <article class="media-item" data-category="vision3d4d imgvid">
               <div class="media-thumb">
                 <video muted autoplay loop playsinline preload="metadata"><source src="videos/shape-for-motion.mp4" type="video/mp4"></video>
               </div>
@@ -1334,7 +1363,7 @@
               </div>
             </article>
 
-            <article class="media-item" data-category="3dgen">
+            <article class="media-item" data-category="vision3d4d">
               <div class="media-thumb">
                 <video muted autoplay loop playsinline preload="metadata"><source src="videos/mage.mp4" type="video/mp4"></video>
               </div>
@@ -1352,7 +1381,7 @@
               </div>
             </article>
 
-            <article class="media-item" data-category="3dgen">
+            <article class="media-item" data-category="vision3d4d">
               <div class="media-thumb">
                 <video muted autoplay loop playsinline preload="metadata"><source src="videos/phidias.mp4" type="video/mp4"></video>
               </div>
@@ -1379,7 +1408,7 @@
           <div class="year-header"><span class="y">2024</span><span class="line"></span></div>
           <div class="media-list">
 
-            <article class="media-item" data-category="3dgen">
+            <article class="media-item" data-category="vision3d4d">
               <div class="media-thumb">
                 <video muted autoplay loop playsinline preload="metadata"><source src="videos/themestation.mp4" type="video/mp4"></video>
               </div>
@@ -1489,7 +1518,7 @@
 
   <footer>
     <div class="footer-inner">
-      <span>&copy; Zhenwei Wang &nbsp;&middot;&nbsp; November 2026</span>
+      <span>&copy; Zhenwei Wang &nbsp;&middot;&nbsp; December 2026</span>
       <span id="visitCount">
         <script type="text/javascript">
           var sc_project = 12961588;
