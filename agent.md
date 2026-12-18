@@ -40,7 +40,7 @@
 
 - 普通论文保留完整作者顺序，在 `authors` 中按原顺序写纯文本，生成器会自动加粗 Zhenwei Wang。按原文含义映射站内标记，`*` 表示共同贡献，`^` 表示实习生，`†` 表示通讯作者。不要照搬单位编号或根据排序猜测贡献。
 - 正式录用后写成 `ICLR, 2027` 这样的简称和会议年份。预印本只确认了 arXiv 时写 `arXiv Preprint, YYYY`。会议年可以和 arXiv 年、News 月份不同。不要从上传时间推断录用年份。
-- 技术报告参考 HY-World 2.0，标为 `Technical Report, YYYY`。有个人署名时列作者。团队署名时按来源保留团队名，个人角色仅在用户或可靠材料明确后展示，例如 `Core Contributor`。报告的 BibTeX 用正式作者或团队名。
+- 技术报告标为 `Technical Report, YYYY`。有个人署名时列作者。团队署名的 HY-World 1.0 和 2.0 在卡片署名行统一只显示 `Core Contributor`，团队名保留在 BibTeX 中。新报告的个人角色仅在用户或可靠材料明确后展示。
 - 一句话说明读者能看到什么结果，以及方法有什么特点。优先用具体动词，避免复述长标题、照搬摘要或堆砌形容词。例如 WorldExpand 使用 “Expand a 3D world by jointly generating panoramas at a few carefully chosen viewpoints.”
 - 标题链接到论文或报告。按实际可用资源补齐 arXiv、PDF 或 Report、Demo、Project、Code、Cite。核实每个链接，省略空链接和占位按钮。用 `paper` 存标题链接，`links` 存按钮。GitHub 代码库用 `repo` 填 `owner/repo`，`stars` 填核实的初始星数。只有独立子目录时可填 `links.Code`。
 - 优先使用官方 BibTeX。Cite 弹窗的引用类型、标题、作者、年份、会议或期刊必须与条目一致。会议通常用 `@inproceedings`，期刊用 `@article`，技术报告用 `@techreport`。在 JSON 的 `bibtex` 内用 `\n` 表示换行，生成器统一做 HTML 转义。核对引用键年份。
