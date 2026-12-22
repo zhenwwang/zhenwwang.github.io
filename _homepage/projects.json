@@ -1,8 +1,23 @@
 {
   "highlights": [
+    "hy-world-3",
     "worldmirror",
     "hy-world-2",
     "worldplay"
   ],
+  "standalone": {
+    "hy-world-3": {
+      "name": "HY-World 3.0",
+      "summary": "Build a 3D world from text or images, then move or replace individual objects.",
+      "poster": "images/previews/HYWorld_3.0.webp",
+      "video": "videos/previews/HYWorld_3.0.mp4",
+      "alt": "HY-World 3.0 city fly-through, room editing, airfield blockout, and exploration on foot and in flight",
+      "links": {
+        "Project": "https://3d-models.hunyuan.tencent.com/world/",
+        "Demo": "https://3d.hunyuan.tencent.com/sceneTo3D",
+        "Video": "https://x.com/ZavierZWWang/status/2135313048483369149"
+      }
+    }
+  },
   "archive": {}
 }

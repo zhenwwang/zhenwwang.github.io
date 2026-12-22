@@ -68,9 +68,7 @@ def preview(paper):
             f'data-name="{name}" hidden><span aria-hidden="true">▶</span></button>')
 
 
-def highlight(paper, catalog):
-    name = escape(paper.get('highlight_name', paper['name']))
-    key = paper['id']
+def paper_actions(paper, catalog):
     label = 'Report' if paper['venue'] == 'Technical Report' else 'Paper'
     actions = [link(paper['paper'], label)]
     if code_url(paper):
@@ -81,9 +79,20 @@ def highlight(paper, catalog):
         previous = catalog[paper['earlier']]
         target = '#' + previous['id'] if 'id' in previous else previous['paper']
         actions.append(link(target, previous['name']))
+    return actions
+
+
+def highlight(paper, catalog):
+    name = paper.get('highlight_name', paper['name'])
+    if 'id' in paper:
+        target = '#' + paper['id']
+        actions = paper_actions(paper, catalog)
+    else:
+        target = paper['links']['Project']
+        actions = [link(url, label) for label, url in paper['links'].items()]
     return f'''<article class="feature">
             <div class="preview">{preview(paper)}</div>
-            <h3><a href="#{key}">{name}</a></h3>
+            <h3>{link(target, name)}</h3>
             <p>{escape(paper["summary"])}</p>
             <div class="resources">{" ".join(actions)}</div>
           </article>'''
@@ -138,6 +147,7 @@ def build():
     projects = load('projects')
     papers = load('publications')
     catalog = projects['archive'].copy()
+    catalog.update(projects['standalone'])
     for p in papers:
         key = p['id']
         if not re.fullmatch(r'[a-z0-9-]+', key) or key in catalog:
@@ -146,10 +156,11 @@ def build():
             raise ValueError('Check publication tags: ' + key)
         if not re.search(r'\byear\s*=\s*[{"]' + str(p['year']) + r'[}"]', p['bibtex']):
             raise ValueError('Check citation year: ' + key)
-        for media in ('poster', 'video'):
-            if media in p and not (ROOT / p[media]).is_file():
-                raise FileNotFoundError(p[media])
         catalog[key] = p
+    for item in catalog.values():
+        for media in ('poster', 'video'):
+            if media in item and not (ROOT / item[media]).is_file():
+                raise FileNotFoundError(item[media])
     filters = '\n          '.join(
         f'<button class="filter-btn" type="button" data-filter="{key}" aria-pressed="false">{escape(name)}</button>'
         for key, name in TAGS.items())

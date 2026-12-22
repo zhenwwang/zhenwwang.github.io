@@ -15,7 +15,8 @@
 - 首页使用 `_homepage/page.html` 模板，样式与交互分别在 `home.css` 和 `home.js`。维持简介、Research Highlights、News、Selected Publications、经历与学术服务的顺序。
 - 保留首页原有英文标语、团队身份、博士导师与合作经历、研究方向。个人简介不另加项目负责人或核心贡献者的自述。保留博士经历在简介中，不单列 Education，不展示本科院校或 CV。
 - 联系方式放在顶部个人简介下方，依次为 Scholar、GitHub、X、LinkedIn 和邮箱。手机和桌面都保持在同一行，页脚不重复列出。
-- Research Highlights 默认展示 WorldMirror、HY-World 2.0、WorldPlay (HY-World 1.5)，共用论文的素材、资源链接和一句话项目说明。项目说明用具体动词开头，不用第一人称。更换代表作或首屏信息时检查分享图 `images/share.jpg` 是否需要同步。
+- Research Highlights 依次展示 HY-World 3.0、WorldMirror、HY-World 2.0、WorldPlay (HY-World 1.5)。桌面一行四项，平板两列，手机单列。项目说明用具体动词开头，不用第一人称。更换代表作或首屏信息时检查分享图 `images/share.jpg` 是否需要同步。
+- 已有论文的项目共用论文条目的素材、资源链接和一句话说明。只更新 News 和 Highlights 时，尚未收录的项目可先写入 `_homepage/projects.json` 的 `standalone`，标题和新闻链接到 `links.Project`。之后加入论文时，沿用同一 ID 并移除对应的独立条目。
 
 ## Publications 分类
 
