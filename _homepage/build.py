@@ -73,8 +73,11 @@ def paper_actions(paper, catalog):
     actions = [link(paper['paper'], label)]
     if code_url(paper):
         actions.append(link(code_url(paper), 'Code'))
-    if 'Demo' in paper['links']:
-        actions.append(link(paper['links']['Demo'], 'Demo'))
+    elif 'Project' in paper['links']:
+        actions.append(link(paper['links']['Project'], 'Project'))
+    for resource in ('Demo', 'Video'):
+        if resource in paper['links']:
+            actions.append(link(paper['links'][resource], resource))
     if 'earlier' in paper:
         previous = catalog[paper['earlier']]
         target = '#' + previous['id'] if 'id' in previous else previous['paper']
@@ -84,6 +87,7 @@ def paper_actions(paper, catalog):
 
 def highlight(paper, catalog):
     name = paper.get('highlight_name', paper['name'])
+    media = {**paper, **paper.get('highlight_preview', {})}
     if 'id' in paper:
         target = '#' + paper['id']
         actions = paper_actions(paper, catalog)
@@ -91,7 +95,7 @@ def highlight(paper, catalog):
         target = paper['links']['Project']
         actions = [link(url, label) for label, url in paper['links'].items()]
     return f'''<article class="feature">
-            <div class="preview">{preview(paper)}</div>
+            <div class="preview">{preview(media)}</div>
             <h3>{link(target, name)}</h3>
             <p>{escape(paper["summary"])}</p>
             <div class="resources">{" ".join(actions)}</div>
@@ -158,9 +162,10 @@ def build():
             raise ValueError('Check citation year: ' + key)
         catalog[key] = p
     for item in catalog.values():
-        for media in ('poster', 'video'):
-            if media in item and not (ROOT / item[media]).is_file():
-                raise FileNotFoundError(item[media])
+        for media in (item, item.get('highlight_preview', {})):
+            for key in ('poster', 'video'):
+                if key in media and not (ROOT / media[key]).is_file():
+                    raise FileNotFoundError(media[key])
     filters = '\n          '.join(
         f'<button class="filter-btn" type="button" data-filter="{key}" aria-pressed="false">{escape(name)}</button>'
         for key, name in TAGS.items())

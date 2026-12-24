@@ -48,6 +48,35 @@
     "bibtex": "@inproceedings{yin2027worldexpand,\n  title = {WorldExpand: Building Coherent 3D Worlds via Sparse Joint Panoramic Expansion},\n  author = {Yin, Yuyang and Cao, Chenjie and Zuo, Xuhui and Gong, Yuning and Wang, Pengfei and Wu, Junta and Wang, Zhenwei and Zhao, Yao and Wang, Tengfei and Wei, Yunchao and Guo, Chunchao},\n  booktitle = {International Conference on Learning Representations},\n  year = {2027}\n}"
   },
   {
+    "id": "hy-world-3",
+    "name": "HY-World 3.0",
+    "title": "HY-World 3.0: Towards High-Resolution, Large-Scale, and Editable 3D Worlds Generation",
+    "year": 2026,
+    "venue": "Technical Report",
+    "authors": "Core Contributor",
+    "tags": [
+      "worldmodel",
+      "vision3d4d"
+    ],
+    "summary": "Build a 3D world from text or images, then move or replace individual objects.",
+    "poster": "images/previews/HYWorld_3.0.webp",
+    "video": "videos/previews/HYWorld_3.0.mp4",
+    "alt": "HY-World 3.0 city fly-through, room editing, airfield blockout, and exploration on foot and in flight",
+    "highlight_preview": {
+      "poster": "images/previews/HYWorld_3.0_highlight.webp",
+      "video": "videos/previews/HYWorld_3.0_highlight.mp4",
+      "alt": "HY-World 3.0 forest spellcasting, room editing, an airfield built from a blockout, a walking robot, and a dragon battle"
+    },
+    "paper": "https://arxiv.org/abs/2612.34622",
+    "links": {
+      "arXiv": "https://arxiv.org/abs/2612.34622",
+      "Demo": "https://3d.hunyuan.tencent.com/sceneTo3D",
+      "Project": "https://3d-models.hunyuan.tencent.com/world/",
+      "Video": "https://x.com/ZavierZWWang/status/2135313048483369149"
+    },
+    "bibtex": "@techreport{hyworld3_2026,\n  title   = {Hy World 3: Towards High-Resolution, Large-Scale, and Editable 3D Worlds Generation},\n  author  = {{HyWorld Team}},\n  institution = {Tencent Hunyuan},\n  year    = {2026},\n  eprint  = {2612.34622},\n  archivePrefix = {arXiv},\n  primaryClass = {cs.CV},\n  url     = {https://arxiv.org/abs/2612.34622}\n}"
+  },
+  {
     "id": "moca",
     "name": "MoCA",
     "title": "MoCA: Mixture-of-Components Attention for Scalable Compositional 3D Generation",
